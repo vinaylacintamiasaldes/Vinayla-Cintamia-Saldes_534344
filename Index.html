@@ -1,0 +1,242 @@
+<!--Mendeklarasikan yang digunakan di bagian paling awal dokumen HTML untuk memberi tahu browser bahwa halaman web tersebut menggunakan HTML-->
+<!DOCTYPE html>
+<!--Untuk membuka struktur utama dokumen HTML dan memberi tahu browser bahwa bahasa utama yang digunakan dalam halaman web tersebut adalah Bahasa Indonesia -->
+<html lang="id">
+<!--Untuk menampung informasi penting tentang halaman web yang tidak langsung ditampilkan di layar-->
+<head>
+<!--Menetapkan judul halaman “Sistem Informasi Statistik Kabupaten Bantul - Tahun 2023” dan akan muncul di tab browser-->
+  <title>Sistem Informasi Statistik Kabupaten Bantul - Tahun 2023</title>
+<!--Mengimpor pustaka Chart.js agar halaman bisa menampilkan grafik interaktif-->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<!--Berisi kode CSS untuk mengatur tampilan halaman seperti header, warna, ukuran huruf, warna tabel, logo (beserta ukuran logo), peta,  dan tata letak elemen-elemen web-->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fef9e7;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      text-align: center;
+      background-color: #fbb4e0;
+      padding: 15px;
+      border-bottom: 3px solid #e27c92b9;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    header h2 {
+      margin: 5px 0;
+      font-size: 18px;
+    }
+    .content {
+      padding: 20px 40px;
+    }
+    .content p {
+      text-align: justify;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      background-color: white;
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 8px;
+      text-align: center;
+      font-size: 14px;
+    }
+    th {
+      background-color: #efd7ecec;
+      color: black;
+    }
+    .chart-container {
+      width: 100%;
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    footer {
+      position: relative;
+      text-align: center;
+      font-size: 13px;
+      padding: 15px;
+      margin-top: 25px;
+      background-color: #fbb4e0;
+      border-top: 3px solid #e27c92b9;
+    }
+    img.map {
+      float: left;
+      width: 300px;
+      margin: 10px 20px 10px 0;
+      border: 1px solid #aaa;
+    }
+    .logo-bps {
+      position: absolute;
+      bottom: 6px;
+      right: 10px;
+      width: 70px;
+      opacity: 0.9;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+    .logo-bps:hover {
+      transform: scale(1.1);
+      opacity: 1;
+    }
+  </style>
+  <!--Menandakan dimulainya bagian utama web-->
+</head>
+<!--Tempat semua isi halaman yang terlihat oleh pengguna ditampilkan-->
+<body>
+<!--Sebagai bagian kepala halaman, menampilkan judul dan logo resmi Kabupaten Bantul.-->
+  <header>
+<!--Gambar logo Kabupaten Bantul dengan ukuran lebar 70 piksel-->
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuZMZ974laYpb4gIBe6cKEg16avvrQei3ue10PrXpelrl8p30t5hMrVTygRw4UgmNsUPZrmNor_EfFNeU8eKKRB2aZZJBmtC9-3SGyU2uRP8J98UwFmq5R6nssTgvGgGcwKm23xDkk1CLY5o6M11zDBUN85GcOvprRbBtiiXE4a8qsjB2lnvfYEA/s320/GKL1_logo_kabupaten_bantul%20-%20Koleksilogo.com.png" 
+     alt="Logo Kabupaten Bantul" width="70">
+<!--Berisi judul utama-->
+    <h1>SISTEM INFORMASI STATISTIK</h1>
+<!--Berisi subjudul-->
+    <h2>KABUPATEN BANTUL TAHUN 2023</h2>
+  </header>
+<!--Berfungsi sebagai wadah utama untuk menampung isi halaman, yang menampilkan informasi mengenai Kabupaten Bantul.-->
+  <div class="content">
+<!--Digunakan untuk menampilkan gambar peta Kabupaten Bantul dari tautan yang disediakan. Atribut alt digunakan jika gambar tidak bisa dimuat, sedangkan "class" digunakan untuk menghubungkan gambar tersebut dengan pengaturan gaya CSS agar tampil sesuai desain halaman.-->
+    <img src="https://2.bp.blogspot.com/-WSYiDOXegxw/XEhA93RfUoI/AAAAAAAAE8o/UacCDod4n0YGjr88pQifWnOmqpc_AZvEwCLcBGAs/s1600/peta-kabupaten-bantul.jpg" 
+         alt="Peta Kabupaten Bantul" class="map">
+<!--(p) berfungsi untuk menampilkan sebuah paragraf teks berisi penjelasan lengkap tentang Kabupaten Bantul. sedangkan (/p) digunakan agar teks tersusun rapi dan mudah dibaca di halaman web, dengan jarak serta format paragraf yang diatur melalui gaya CSS.-->
+    <p>
+      Kabupaten Bantul adalah sebuah kabupaten di Provinsi Daerah Istimewa Yogyakarta, Indonesia. 
+      Pemerintahannya berkedudukan di kota Bantul. Kabupaten Bantul terdiri atas 17 kecamatan, 
+      yang dibagi lagi atas 75 kelurahan, serta 933 desa. Wilayah Bantul berbatasan langsung dengan 
+      Kabupaten Sleman dan Kota Yogyakarta di sebelah utara, Samudra Hindia di sebelah selatan, 
+      Kabupaten Kulon Progo di sebelah barat, serta Kabupaten Gunungkidul di sebelah timur. 
+      Secara topografis, wilayah Kabupaten Bantul terdiri dari dataran rendah di bagian tengah 
+      dan selatan, serta daerah perbukitan di bagian timur seperti di Kecamatan Imogiri, 
+      Dlingo, dan Piyungan. Kondisi geografis tersebut membuat Bantul memiliki potensi besar 
+      di bidang pertanian, pariwisata alam, dan industri kreatif. Di bagian selatan, garis 
+      pantai Bantul yang membentang luas, seperti Pantai Parangtritis, Pantai Samas, dan 
+      Pantai Kuwaru, menjadi destinasi wisata unggulan yang terkenal hingga ke mancanegara. 
+      Dalam bidang demografi, Kabupaten Bantul memiliki jumlah penduduk lebih dari 900 ribu jiwa, 
+      dengan tingkat kepadatan penduduk yang bervariasi antar kecamatan. Kecamatan Banguntapan, Sewon, 
+      dan Kasihan merupakan wilayah dengan kepadatan penduduk tertinggi karena berdekatan langsung dengan 
+      pusat Kota Yogyakarta. Sementara itu, wilayah seperti Dlingo dan Pajangan memiliki kepadatan 
+      penduduk yang lebih rendah karena karakter wilayahnya yang perbukitan dan lebih banyak digunakan 
+      untuk hutan rakyat maupun pertanian lahan kering.
+    </p>
+<!--Menampilkan data dalam bentuk tabel mengenai data statistik kecamatan di Kabupaten Bantul.-->
+    <table>
+<!--Berisi judul kolom yang ditandai dengan tag (th) yaitu nama kecamatan, luas wilayah, jumlah penduduk, dan kepadatan penduduk.-->
+      <tr>
+        <th>Kecamatan</th>
+        <th>Luas Wilayah (Km²)</th>
+        <th>Jumlah Penduduk</th>
+        <th>Kepadatan Penduduk</th>
+<!--Berisi data dari masing-masing kecamatan yang ditulis dalam sel (td). Tabel ini membantu menampilkan informasi statistik secara terstruktur, rapi, dan mudah dibaca di halaman web. -->
+      </tr>
+      <tr><td>SRANDAKAN</td><td>18,51</td><td>31.123</td><td>3.834</td></tr>
+      <tr><td>SANDEN</td><td>23,11</td><td>31.879</td><td>5.630</td></tr>
+      <tr><td>KRETEK</td><td>26,47</td><td>30.828</td><td>6.546</td></tr>
+      <tr><td>PUNDONG</td><td>23,11</td><td>36.180</td><td>4.997</td></tr>
+      <tr><td>BAMBANGLIPURO</td><td>23,09</td><td>42.026</td><td>5.465</td></tr>
+      <tr><td>PANDAK</td><td>24,26</td><td>52.434</td><td>8.805</td></tr>
+      <tr><td>BANTUL</td><td>21,81</td><td>66.027</td><td>15.145</td></tr>
+      <tr><td>JETIS</td><td>23,53</td><td>59.554</td><td>10.055</td></tr>
+      <tr><td>IMOGIRI</td><td>54,92</td><td>64.723</td><td>15.184</td></tr>
+      <tr><td>DLINGO</td><td>59,54</td><td>40.460</td><td>4.203</td></tr>
+      <tr><td>PLERET</td><td>24,20</td><td>49.640</td><td>10.767</td></tr>
+      <tr><td>PIYUNGAN</td><td>33,26</td><td>54.112</td><td>5.054</td></tr>
+      <tr><td>BANGUNTAPAN</td><td>28,42</td><td>116.177</td><td>37.947</td></tr>
+      <tr><td>SEWON</td><td>27,90</td><td>107.256</td><td>15.174</td></tr>
+      <tr><td>KASIHAN</td><td>32,09</td><td>107.495</td><td>15.955</td></tr>
+      <tr><td>PAJANGAN</td><td>33,29</td><td>37.740</td><td>3.630</td></tr>
+      <tr><td>SEDAYU</td><td>34,19</td><td>49.507</td><td>5.981</td></tr>
+    </table>
+<!--Digunakan untuk menutup elemen-->
+  </div>
+<!--Untuk memuat elemen berupa sebuah grafik, dengan kelas chart-container-->
+  <div class="chart-container">
+<!--Judul grafik yang ditampilkan di tengah halaman-->
+    <h3 style="text-align:center;">Grafik Batang Kepadatan Penduduk per Kecamatan (2023)</h3>
+<!--Menampilkan grafik batang (chart bar)-->
+    <canvas id="chartBar"></canvas>
+<!--Digunakan untuk menutup elemen-->
+  </div>
+<!--Untuk memuat elemen berupa sebuah grafik, dengan kelas chart-container-->
+  <div class="chart-container">
+<!--Judul grafik yang ditampilkan di tengah halaman-->
+    <h3 style="text-align:center;">Grafik Garis Kepadatan Penduduk per Kecamatan (2023)</h3>
+<!--Menampilkan grafik garis (chart line)-->
+    <canvas id="chartLine"></canvas>
+<!--Digunakan untuk menutup elemen-->
+  </div>
+<!--Berfungsi sebagai bagian penutup halaman web (header bawah), beriai informasi detail intansi, yaitu Pemerintah Kabupaten Bantul, lengkap dengan nomor telepon, dan alamat email resmi. (br) digunakan untuk memberi baris baru agar ingormasi dapat terpisah dan lebih rapi.-->
+  <footer>
+    Pemerintah Kabupaten Bantul<br>
+    Jl. Robert Wolter Monginsidi No.1 Bantul, Yogyakarta, Indonesia 55711<br>
+    Telp: (0274) 367509 | Email: diskominfo@bantulkab.go.id
+<!--Menambahkan elemen gambar untuk menampilkan logo Badan Pusat Statistik (BPS).(src) berisi tautan menuju file gambar. (alt) digunakan jika gambar tidak bisa dimuat. (class) digunakan agar tampilan logo dapat diatur melalui CSS, misalnya posisi dan ukurannya.-->
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXVsjexvYiipxotrTelHjbmP0WFXXpyxRHdo5DgdzCwUyIUc_BW0zMlTbx6ektRSCoOmpAYluzJSvD9-pz5daZMXrT3mXDRSgicVL3y2UJcfRdHsi_p7o4l13-_bOqgwPp078wHqKibbM/s1225/logo+badan+pusat+statistik+.png" 
+         alt="Logo BPS" class="logo-bps">
+<!--Menutup bagian footer, menandai akhir dari informasi penutup halaman web.-->
+  </footer>
+<!--Bagian dari JavaScript yang digunakan untuk menyiapkan data grafik. (labels) berisi daftar nama kecamatan di Kabupaten Bantul yang akan menjadi label sumbu X pada grafik. (dataKepadatan) menyimpan nilai kepadatan penduduk masing-masing kecamatan yang akan ditampilkan sebagai data pada grafik. Kedua variabel tersebut nantinya akan digunakan oleh pustaka Chart.js untuk membuat visualisasi data dalam bentuk grafik batang dan grafik garis.-->
+  <script>
+    const labels = ['Srandakan','Sanden','Kretek','Pundong','Bambanglipuro','Pandak','Bantul','Jetis','Imogiri','Dlingo','Pleret','Piyungan','Banguntapan','Sewon','Kasihan','Pajangan','Sedayu'];
+    const dataKepadatan = [3834,5630,6546,4997,5465,8805,15145,10055,15184,4203,10767,5054,37947,15174,15955,3630,5981];
+
+    // Grafik Batang (Untuk membuat grafik batang (bar chart) berdasarkan data kepadatan penduduk per kecamatan.)
+    new Chart(document.getElementById('chartBar'), {
+      type: 'bar',
+      data: {
+        labels: labels,
+        datasets: [{
+          label: 'Kepadatan (jiwa/km²)',
+          data: dataKepadatan,
+          backgroundColor: '#f58ac1',
+          borderColor: '#b84b7e',
+          borderWidth: 1
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: { beginAtZero: true }
+        }
+      }
+    });
+
+    // Grafik Garis (Untuk membuat grafik garis (line chart) berdasarkan data kepadatan penduduk per kecamatan.)
+    new Chart(document.getElementById('chartLine'), {
+      type: 'line',
+      data: {
+        labels: labels,
+        datasets: [{
+          label: 'Kepadatan (jiwa/km²)',
+          data: dataKepadatan,
+          fill: false,
+          borderColor: '#e27c92',
+          backgroundColor: '#e27c92',
+          tension: 0.3,
+          pointRadius: 4,
+          pointBackgroundColor: '#b84b7e'
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: { beginAtZero: true }
+        }
+      }
+    });
+  </script>
+<!--Menandai akhir dari kode JavaScript.-->
+<!--(body) dan (html) digunakan untuk menutup bagian isi halaman dan keseluruhan dokumen HTML, menandakan bahwa kode web telah selesai sepenuhnya.-->
+</body>
+</html>
